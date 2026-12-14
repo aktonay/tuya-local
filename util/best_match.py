@@ -5,6 +5,8 @@ import sys
 from custom_components.tuya_local.helpers.device_config import possible_matches
 
 
+import utils.transport
+import utils.session
 class FakeDevice:
     def __init__(self, dps):
         self._dps = dps
